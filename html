@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IronClad Cybersecurity | Protecting Jamaican SMEs</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0A192F;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+section {
+    padding: 80px 0;
+}
+
+h1, h2, h3 {
+    font-family: 'Orbitron', sans-serif;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2.2rem;
+}
+
+/* Navigation */
+nav {
+    background: #07121F;
+    padding: 20px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: #00B4D8;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #00B4D8;
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(rgba(10,25,47,0.9), rgba(10,25,47,0.9)),
+    url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b') center/cover no-repeat;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    padding-top: 80px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    color: #ccc;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #00B4D8;
+    color: #000;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 10px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0096c7;
+}
+
+/* About */
+.about {
+    background: #112240;
+    text-align: center;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    color: #ddd;
+}
+
+/* Services */
+.services {
+    background: #0A192F;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.service-card {
+    background: #112240;
+    padding: 30px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    background: #1b2f4b;
+}
+
+.service-card h3 {
+    margin-bottom: 15px;
+    color: #00B4D8;
+}
+
+/* Locations */
+.locations {
+    background: #112240;
+    text-align: center;
+}
+
+.location-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.location-list span {
+    background: #0A192F;
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+
+/* Contact */
+.contact {
+    background: #0A192F;
+}
+
+form {
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+input, select, textarea {
+    padding: 12px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 5px;
+}
+
+textarea {
+    resize: none;
+    height: 120px;
+}
+
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    background: #00B4D8;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0096c7;
+}
+
+/* Footer */
+footer {
+    background: #07121F;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9rem;
+    color: #aaa;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+    <div class="container nav-container">
+        <div class="logo">IRONCLAD</div>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#locations">Locations</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </div>
+</nav>
+
+<div style="height: 80px;">
+    insert <img src="ironclad.png" alt="">
+</div> <!-- Spacer for fixed nav -->
+
+<hr>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="container">
+        <h1>Enterprise-Level Cybersecurity for Jamaican SMEs</h1>
+        <p>Protecting your business with affordable, practical, and high-quality cybersecurity solutions.</p>
+        <a href="#contact" class="btn">Request Consultation</a>
+        <a href="#services" class="btn">Our Services</a>
+    </div>
+</section>
+
+<!-- About -->
+<section class="about" id="about">
+    <div class="container">
+        <h2>About IronClad Cybersecurity</h2>
+        <p>
+            IronClad Cybersecurity provides cybersecurity consulting and training services 
+            designed specifically for small and medium enterprises in Jamaica. 
+            Our mission is to protect businesses from cyber threats while educating 
+            owners and staff on cybersecurity best practices.
+        </p>
+    </div>
+</section>
+
+<!-- Services -->
+<section class="services" id="services">
+    <div class="container">
+        <h2>Core Services</h2>
+        <div class="service-grid">
+            <div class="service-card">
+                <h3>Cybersecurity Workshops</h3>
+                <p>Employee awareness training, phishing simulations, and incident response planning to reduce human-error risks.</p>
+            </div>
+            <div class="service-card">
+                <h3>Firewall Solutions</h3>
+                <p>Installation, configuration, monitoring, VPN setup, and ongoing network protection services.</p>
+            </div>
+            <div class="service-card">
+                <h3>IT Security Consulting</h3>
+                <p>Risk assessments, vulnerability scanning, infrastructure hardening, and compliance advisory services.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Locations -->
+<section class="locations" id="locations">
+    <div class="container">
+        <h2>Serving Businesses Across Jamaica</h2>
+        <div class="location-list">
+            <span>Kingston</span>
+            <span>Montego Bay</span>
+            <span>Ocho Rios</span>
+            <span>Negril</span>
+            <span>Nationwide Remote Services</span>
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section class="contact" id="contact">
+    <div class="container">
+        <h2>Request a Free Risk Assessment</h2>
+        <form>
+            <input type="text" placeholder="Full Name" required>
+            <input type="text" placeholder="Company Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <input type="tel" placeholder="Phone Number">
+            <select>
+                <option>Select Service Needed</option>
+                <option>Cybersecurity Workshop</option>
+                <option>Firewall Installation</option>
+                <option>IT Security Audit</option>
+            </select>
+            <textarea placeholder="Tell us about your needs"></textarea>
+            <button type="submit">Submit Request</button>
+        </form>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    © 2026 IronClad Cybersecurity | Protecting Jamaican SMEs | <a href="#" style="color: #00B4D8; text-decoration: none;">Privacy Policy</a>
+</footer>
+
+</body>
+</html>
